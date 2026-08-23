@@ -1,32 +1,38 @@
 # ROTEIRO — DEPOIMENTO 1 MINUTO
 
-Troque o que está entre [ ] pelos seus números reais.
-Não decore. Leia algumas vezes, entenda a ordem e fale com as suas palavras.
+Fale devagar, como se estivesse contando pra um amigo.
+Onde tem [ ], coloque o seu número de verdade.
+Não decore. Leia umas duas vezes e conte com as suas palavras.
 
 ---
 
-O gerente olhou pra mim e falou: "não passou."
-E não soube me explicar por quê.
-Saí de lá me sentindo pequeno.
+Todo mês era a mesma corrida.
+Chegava dia 10 e eu não sabia de onde ia tirar.
+Pagava fornecedor com o dinheiro da folha.
+Pagava a folha com o cartão.
+Só empurrando com a barriga.
 
-[X] anos de empresa. Nunca atrasei uma parcela na vida.
-Faturando [R$ X] por mês — e pagando fornecedor com cheque especial.
+Aí eu fui no banco pedir ajuda.
+Sou cliente lá tem [X] anos. Nunca dei calote em ninguém.
+O rapaz olhou no computador e falou: "infelizmente não deu."
+Só isso. Não deu.
 
-Aí eu fui bater em outro banco. E em outro. Cinco no total.
-Tomei não em todos.
-E cada não que eu tomava ficava registrado no meu CNPJ. Piorando o próximo.
+Fui em outro banco. Não.
+Fui em outro. Não.
+E ninguém me explicava o porquê.
+A gente começa a achar que o problema é a gente.
 
-Quando a Lothem me chamou, eu achei que era mais um.
-Falei isso na cara deles.
+Aí eu conheci a Lothem.
+E eles fizeram uma coisa que ninguém nunca tinha feito comigo:
+sentaram do meu lado e me mostraram por que o banco tava dizendo não.
 
-Só que eles não me prometeram dinheiro nenhum. Fizeram um diagnóstico.
-Me mostraram o que o banco tava vendo da minha empresa — e era feio.
-Balanço com prejuízo numa empresa que dava lucro.
-E era tudo arrumável.
+Não era o meu trabalho. Não era o quanto eu vendia.
+Era um monte de coisa bagunçada que eu nem sabia que existia.
+E dava pra arrumar.
 
-A gente arrumou. Voltei no banco.
-E dessa vez eu não fui pedir favor — eu apresentei, com os números na mão.
-[R$ X liberados.]
+A gente arrumou. Eu voltei no banco.
+E dessa vez saiu.
 
-Hoje eu diria pra qualquer amigo meu: para de bater na porta do banco.
-Descobre primeiro o que eles estão vendo da sua empresa.
+Se você tá na correria que eu tava, escuta uma coisa:
+talvez o problema não seja a sua empresa.
+Talvez ninguém nunca tenha te mostrado o que eles olham.
