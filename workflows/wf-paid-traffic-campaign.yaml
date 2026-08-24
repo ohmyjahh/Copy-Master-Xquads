@@ -1,0 +1,215 @@
+workflow:
+  id: wf-paid-traffic-campaign
+  name: "Campanha de Tráfego Pago — R$ 20k em 18 dias"
+  version: "1.0.0"
+  description: |
+    Workflow completo de campanha de tráfego pago estruturado para arrecadar R$ 20 mil até 11 de setembro.
+    Combina especialistas em copy de alto desempenho, estratégia de oferta e otimização de conversão.
+    De brief até execution checklist: creatives de tráfego, landing page de conversão, email sequence
+    de warm-up, e dashboard de ROI.
+  deadline: "2026-09-11"
+  target_revenue: "20000"
+  entry_agent: copy-master-chief
+  estimated_duration: "90-150 minutes"
+  type: sequential
+  sequence:
+    - agent: copy-master-chief
+      action: diagnose-traffic-campaign
+      creates: campaign_brief
+    - agent: gary-halbert
+      action: write-traffic-creatives
+      creates: ad_copy_variants
+    - agent: alex-hormozi
+      action: design-offer
+      creates: offer_stack
+    - agent: joanna-wiebe
+      action: write-landing-page
+      creates: landing_page_copy
+    - agent: ry-schwartz
+      action: write-email-sequence
+      creates: warmup_emails
+    - agent: copy-master-chief
+      action: optimization-checkpoint
+      creates: optimization_plan
+    - agent: copy-master-chief
+      action: final-campaign-package
+      creates: campaign_execution_package
+
+phases:
+  - id: phase_0
+    name: "Campaign Brief and Strategy"
+    agent: copy-master-chief
+    task: diagnose.md
+    description: |
+      Copy Master Chief recebe o brief da campanha e define:
+      - Produto/serviço sendo oferecido
+      - Avatar do cliente ideal
+      - Posicionamento (por que agora? por que você?)
+      - Estrutura da oferta inicial (lead magnet, tripwire, core offer, etc)
+      - Timeline de 18 dias até 11/09
+      - Orçamento de tráfego estimado
+      - Plataforma principal (Meta/Google/ambas)
+      - Métrica de sucesso (ROAS mínimo, CPL máximo, etc)
+    outputs:
+      - campaign_brief: "markdown"
+      - traffic_calendar: "markdown"
+      - offer_architecture: "object"
+      - avatar_profile: "markdown"
+      - success_metrics: "markdown"
+    checkpoint:
+      gate: "Brief completo com avatar, oferta, timeline, orçamento e KPIs definidos"
+      veto: "Sem avatar ou sem estrutura de oferta — não dá pra criar copy sem isso"
+
+  - id: phase_1
+    name: "Traffic Creatives (Gary Halbert)"
+    agent: gary-halbert
+    task: write-ad-copy.md
+    depends_on: [phase_0]
+    description: |
+      Gary Halbert cria 5 variações de copy para tráfego pago:
+      - 2 curiosity-driven (abrem loops, fazem perguntas)
+      - 2 benefit-driven (direto no ponto, ROI claro)
+      - 1 urgency/scarcity (deadline, vaga limitada, etc)
+      Cada uma com headline provocador (máx 7 palavras), body copy curto e CTA claro.
+      Pensa em "starving crowd" — cada copy fala pra um tipo de empresário.
+    outputs:
+      - ad_copy_variants: "markdown"
+      - headline_bank: "list"
+      - hook_variations: "list"
+      - cta_variations: "list"
+    checkpoint:
+      gate: "5 variações de copy com 5 headlines diferentes e split-test map"
+      veto: "Menos de 5 variações OR headlines genéricas OR sem CTA claro"
+
+  - id: phase_2
+    name: "Offer Design (Alex Hormozi)"
+    agent: alex-hormozi
+    task: create-offer.md
+    depends_on: [phase_0]
+    description: |
+      Alex Hormozi desenha a oferta completa usando a Value Equation:
+      (Resultado Desejado x Percepção de Possibilidade) / (Tempo Percebido x Esforço Percebido)
+      Define:
+      - Lead magnet de primeira camada (opt-in rápido)
+      - Tripwire (oferta low-ticket pra prover prova social)
+      - Core offer (o produto/serviço que gera o R$ 20k)
+      - Bônus que viram diferenciais (não água)
+      - Estrutura de preço (parcelado? combo? limited spots?)
+      - Deadline real e comunicada
+    outputs:
+      - offer_stack: "markdown"
+      - value_equation_analysis: "markdown"
+      - pricing_strategy: "markdown"
+      - bonus_architecture: "markdown"
+    checkpoint:
+      gate: "Oferta completa com lead magnet, tripwire, core offer e deadline"
+      veto: "Sem tripwire OR bônus genéricos OR sem motivo claro de urgência"
+
+  - id: phase_3
+    name: "Landing Page Copy (Joanna Wiebe)"
+    agent: joanna-wiebe
+    task: write-landing-page.md
+    depends_on: [phase_1, phase_2]
+    description: |
+      Joanna Wiebe escreve copy para landing page de conversão máxima:
+      - Headline que abra com a dor/desejo do avatar
+      - Subheadline que posicione a solução
+      - Bullet points que falam o que o cliente ganha (não features, resultados)
+      - Seção de "por que você/agora/isso" (autoridade, prova social, urgência)
+      - Objeção handling (por que não X? por que não fazer sozinho?)
+      - Close com CTA button repetido 2x (meio + fim da página)
+      - Garantia ou risco reversal (se não gostar, devolve)
+    outputs:
+      - landing_page_copy: "markdown"
+      - lp_structure_outline: "markdown"
+      - objection_handlers: "markdown"
+      - trust_elements: "list"
+    checkpoint:
+      gate: "LP copy completa com seções de dor, solução, prova, objeção e garantia"
+      veto: "Sem seção de prova social OR sem objeção handling OR CTA vago"
+
+  - id: phase_4
+    name: "Email Sequence (Ry Schwartz)"
+    agent: ry-schwartz
+    task: write-email-sequence.md
+    depends_on: [phase_3]
+    description: |
+      Ry Schwartz cria a sequência de email pós-clique:
+      - Email 1: Bem-vindo + micro-qualificação (qual seu maior desafio?)
+      - Email 2: Prova social (cliente case + resultado concreto)
+      - Email 3: Educação + urgência (deadline real, vagas limitadas)
+      - Email 4: Objeção final (por que não esperar? por que agora?)
+      - Email 5: Close com oferta final + garantia
+      Cada email tem uma emoção específica (não são todas de venda).
+    outputs:
+      - warmup_emails: "markdown"
+      - email_calendar: "markdown"
+      - subject_line_bank: "list"
+      - emotional_arc: "markdown"
+    checkpoint:
+      gate: "5 emails com subject lines testáveis e emotional arc clara"
+      veto: "Menos de 5 emails OR todos com tom de venda OR sem qualificação"
+
+  - id: phase_5
+    name: "Optimization Checkpoint"
+    agent: copy-master-chief
+    task: review.md
+    depends_on: [phase_1, phase_3, phase_4]
+    description: |
+      Copy Master Chief revisa toda a campanha sob lente de otimização:
+      - Copy dos ads align com messaging da landing page? (continuidade)
+      - Cada email move o avatar em direção ao yes? (não força prematura)
+      - Donde vem o urgência? É real ou fabricada?
+      - Há redundância em copy? (repetição sem progressão)
+      - Prova social está distribuída ou concentrada num lugar só?
+      - Qual é o ROAS mínimo que precisa pra bater os R$ 20k?
+      Calcula back-of-napkin: se precisa R$ 20k de receita, quanto de tráfego é necessário?
+    outputs:
+      - optimization_plan: "markdown"
+      - redundancy_audit: "markdown"
+      - math_model: "markdown"
+      - traffic_volume_needed: "object"
+    checkpoint:
+      gate: "Gaps identificados E plano de otimização pré-launch"
+      veto: "Nenhum gap encontrado — significa que a review foi rasa"
+
+  - id: phase_6
+    name: "Campaign Execution Package"
+    agent: copy-master-chief
+    task: review.md
+    depends_on: [phase_5]
+    description: |
+      Copy Master Chief compila o pacote executivo:
+      - Todas as creatives de tráfego (5 variações)
+      - Landing page copy (pronta pra integrador)
+      - Email sequence (5 emails com subject lines)
+      - Offer sheet (o que o cliente paga, o que recebe, deadline)
+      - Campaign calendar (dias 1-18 até 11/09)
+      - Daily budget ramp-up (se começar pequeno e escalar)
+      - Success dashboard metrics (visits, click-through, conversão, ROAS)
+      - Pause triggers (quando pausar? quando escalar?)
+    outputs:
+      - campaign_execution_package: "markdown"
+      - master_calendar: "markdown"
+      - creative_pack: "markdown"
+      - daily_budget_schedule: "object"
+      - pause_and_scale_triggers: "markdown"
+    checkpoint:
+      gate: "Pacote completo com criatives, landing page, emails, calendário e dashboard"
+      veto: "Faltando qualquer deliverable OR sem dashboard de monitoramento"
+
+completion_criteria:
+  - "5 variações de copy de tráfego criadas por Gary Halbert"
+  - "Oferta desenhada por Alex Hormozi com tripwire e core offer"
+  - "Landing page copy escrita por Joanna Wiebe com seções completas"
+  - "Email sequence de 5 emails criada por Ry Schwartz"
+  - "Checkpoint de otimização passado — gaps identificados e plano definido"
+  - "Pacote executivo completo pronto para rodar"
+  - "Math model que mostra quantas conversões são precisas pra bater R$ 20k"
+  - "Calendar com dias 1-18 até 11/09 com milestones e deadlines"
+
+notes: |
+  A campanha tem 18 dias. Cada dia conta. O orçamento deve estar rodando
+  no máximo dia 2 (segunda-feira para pegar segunda onda de tráfego).
+  Setup é dia 1 (criação de campanhas no Facebook/Google Ads).
+  Primeiras 24h são teste de volume — se o ROAS cair abaixo do mínimo, pause e volta pra phase_5.
